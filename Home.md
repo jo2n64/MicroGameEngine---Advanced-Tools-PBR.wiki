@@ -8,6 +8,7 @@ blablabla explanation bla
 **Relevance**: PBR is relevant blablabla
 
 ## PBRTexture and PBRColor comparison
+![texturevscolor](https://user-images.githubusercontent.com/22914312/115388892-ba92ec00-a1dc-11eb-8e14-3d0b8b042075.png)
 ### Analysis
 
 ## Light count comparison
