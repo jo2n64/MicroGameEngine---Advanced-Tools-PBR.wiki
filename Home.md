@@ -12,4 +12,5 @@ blablabla explanation bla
 ### Analysis
 
 ## Light count comparison
+![lightcountavg](https://user-images.githubusercontent.com/22914312/115388899-be267300-a1dc-11eb-9685-01701cfc3aaa.png)
 ### Analysis
