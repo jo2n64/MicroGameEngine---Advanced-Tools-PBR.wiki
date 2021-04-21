@@ -30,10 +30,10 @@ Another use found is in image decomposition, where it helps to more accurately p
 ## PBRTexture and PBRColor comparison
 ![texturevscolor](https://user-images.githubusercontent.com/22914312/115550329-02337980-a2aa-11eb-8a62-d3556ad3a79a.png)
 ### Analysis
-The chart shows that both PBRTexture and PBRColor both share relatively the same framerate. Some very minor differences can be noticed at some cases (400 suzannes and the Stanford Dragon) that the average FPS is slightly lower when using a texture. This is mainly because of the additional map information for each layer of the material (albedo, normal, metallic and roughness, where these values are manually set with variables for the PBRColor) in combination with the polygon count (
+The chart shows that for most of the cases, both PBRTexture and PBRColor share relatively the same framerate. The biggest difference by far would be when rendering 400 Stanford Dragons - because of the additional information needed for PBRTexture (albedo, normal, roughness, and metallic map), as well as the polygon count difference (100,000 triangles, compared to 968 for Suzanne, and mere 12 for the cube), are the main reasons why the framerate goes so low.
 
 ## Light count comparison
-![lightcountavg](https://user-images.githubusercontent.com/22914312/115388899-be267300-a1dc-11eb-9685-01701cfc3aaa.png)
+![lightcountavg](https://user-images.githubusercontent.com/22914312/115550336-0495d380-a2aa-11eb-8e33-34ab52f6a010.png)
 ### Analysis
-The chart now shows that there is a huge drop in FPS, due to having more lights, as well as having a lot of objects on screen. This can be attributed to the calculations made in the fragment shader (mention the names). Therefore, in a project setup like this one, it is best to keep the mesh and light count as small as possible, or to implement culling techniques to improve frame rate.
+
 
