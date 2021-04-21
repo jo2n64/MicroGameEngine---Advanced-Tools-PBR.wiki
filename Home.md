@@ -28,8 +28,9 @@ Another use found is in image decomposition, where it helps to more accurately p
 
 
 ## PBRTexture and PBRColor comparison
-![texturevscolor](https://user-images.githubusercontent.com/22914312/115388892-ba92ec00-a1dc-11eb-8e14-3d0b8b042075.png)
+![texturevscolor](https://user-images.githubusercontent.com/22914312/115548822-3443dc00-a2a8-11eb-947b-84967637625e.png)
 ### Analysis
+The chart shows that both PBRTexture and PBRColor both share relatively the same framerate. Some very minor differences can be noticed at some cases (400 suzannes and the Stanford Dragon) that the average FPS is slightly lower when using a texture. This is mainly because of the additional map information for each layer of the material (albedo, normal, metallic and roughness, where these values are manually set with variables for the PBRColor) in combination with the polygon count (
 
 ## Light count comparison
 ![lightcountavg](https://user-images.githubusercontent.com/22914312/115388899-be267300-a1dc-11eb-9685-01701cfc3aaa.png)
