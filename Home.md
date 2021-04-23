@@ -12,7 +12,7 @@ Major factors that contribute to PBR's performance are the number of lights in a
 the meshes provided (more fragments to be calculated), and the number of meshes in the scene.
 
 My scene setup consists of having a plane with an applied PBRColor material, rotating lights around the plane, and varying amounts of meshes
-with PBRColor and PBRTexture being applied (depending on the test done). The PBR was implemented within the Micro Game Engine, an engine made to practiceOpenGL, by following the tutorial on the LearnOpenGL website, content provided by Joey de Vries ([link here](https://learnopengl.com/PBR/Theory)).
+with PBRColor and PBRTexture being applied (depending on the test done). The PBR was implemented within the Micro Game Engine, an engine made to practice OpenGL, by following the tutorial on the LearnOpenGL website, content provided by Joey de Vries ([link here](https://learnopengl.com/PBR/Theory)).
 
 
 
